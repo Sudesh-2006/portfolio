@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudesh | Full Stack Developer Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="90">
+
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <div class="logo-box me-2">RK</div>
+                <div class="brand-text">
+                    <span class="d-block fw-bold name">SUDESH</span>
+                    <span class="d-block subtitle">Full Stack Developer</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="bi bi-list text-white fs-2"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section d-flex align-items-center position-relative overflow-hidden">
+        <div class="circuit-bg"></div>
+        <div class="container position-relative z-1">
+            <div class="row align-items-center min-vh-100 pt-5">
+                <div class="col-lg-6 text-white hero-left" data-aos="fade-right" data-aos-duration="1000">
+                    <h5 class="text-uppercase tracking-wider text-blue mb-2">Hello, I'm</h5>
+                    <h1 class="display-3 fw-bold mb-2">Sudesh</h1>
+                    <h3 class="h2 mb-4 text-light-gray">I am a <span id="typed-text"></span></h3>
+                    <p class="lead text-gray mb-4 max-w-500">I build modern, responsive and user-friendly web applications that solve real-world problems.</p>
+                    <div class="d-flex gap-3 btn-wrapper">
+                        <a href="#contact" class="btn btn-primary-custom"><i class="bi bi-envelope me-2"></i>Hire Me</a>
+                        <a href="#" class="btn btn-outline-custom"><i class="bi bi-download me-2"></i>Download Resume</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-flex justify-content-center hero-right" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="profile-image-wrapper position-relative">
+                        <div class="glow-ring glow-blue"></div>
+                        <div class="glow-ring glow-purple"></div>
+                        <div class="profile-circle">
+                            <img src="assets/images/Screenshot_20251119_154006_Gallery.jpg" alt="Sudesh Profile" class="img-fluid profile-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-white-section">
+        <div class="container py-4">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">ABOUT ME</h2>
+            <div class="row g-4">
+                <div class="col-lg-7" data-aos="fade-right" data-aos-delay="100">
+                    <p class="text-gray fs-5 lh-base mb-3">
+                        I am a highly motivated Full Stack Developer with a passion for designing scalable architectures and writing clean, maintainable systems code. With extensive experience across modern web technologies, I bridge the gap between interface presentation layers and powerful backend processing.
+                    </p>
+                    <p class="text-gray fs-5 lh-base">
+                        My philosophy rests upon structural simplicity and responsive execution. I'm regularly exploring performance optimization pipelines to keep my applications running at blazing-fast speeds.
+                    </p>
+                </div>
+                <div class="col-lg-5" data-aos="fade-left" data-aos-delay="200">
+                    <div class="about-info-card p-4 rounded shadow-sm border-light-bg">
+                        <ul class="list-unstyled mb-0 info-list">
+                            <li class="mb-3 d-flex align-items-center"><i class="bi bi-person-fill text-blue me-3 fs-5"></i> <strong>Name:</strong>&nbsp;Sudesh</li>
+                            <li class="mb-3 d-flex align-items-center"><i class="bi bi-envelope-fill text-blue me-3 fs-5"></i> <strong>Email:</strong>&nbsp;sudesh@example.com</li>
+                            <li class="mb-3 d-flex align-items-center"><i class="bi bi-geo-alt-fill text-blue me-3 fs-5"></i> <strong>Location:</strong>&nbsp;Bangalore, India</li>
+                            <li class="d-flex align-items-center"><i class="bi bi-briefcase-fill text-blue me-3 fs-5"></i> <strong>Availability:</strong>&nbsp;Full-Time / Open to Offers</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="py-5 bg-light-section">
+        <div class="container py-4">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">EDUCATION</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-10" data-aos="zoom-in">
+                    <div class="education-card p-4 bg-white rounded shadow-sm border d-flex flex-column flex-sm-row justify-content-between align-items-sm-center">
+                        <div>
+                            <span class="badge bg-soft-blue text-blue mb-2 px-3 py-2 rounded-pill fw-semibold">2018–2022</span>
+                            <h3 class="h4 fw-bold text-dark mb-1">Bachelor of Technology (B.Tech)</h3>
+                            <h4 class="h6 text-purple fw-semibold mb-2">Computer Science and Engineering</h4>
+                            <p class="text-gray mb-0"><i class="bi bi-building me-2"></i>XYZ Institute of Technology, Bangalore</p>
+                        </div>
+                        <div class="mt-3 mt-sm-0 text-sm-end">
+                            <div class="cgpa-badge">
+                                <span class="d-block text-xs text-uppercase text-gray">CGPA</span>
+                                <span class="fs-4 fw-bold text-blue">8.45 / 10</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-5 bg-white-section">
+        <div class="container py-4">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">EXPERIENCE</h2>
+            <div class="timeline position-relative mx-auto max-w-800">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item d-flex mb-5" data-aos="fade-up">
+                    <div class="timeline-dot-wrapper"><div class="timeline-dot"></div></div>
+                    <div class="timeline-content p-4 bg-light-bg rounded shadow-sm border w-100 ms-4">
+                        <div class="d-flex flex-column flex-md-row justify-content-between mb-2">
+                            <div>
+                                <h3 class="h5 fw-bold text-dark mb-0">Software Developer</h3>
+                                <h4 class="h6 text-blue mb-0">ABC Solutions Pvt. Ltd.</h4>
+                            </div>
+                            <span class="badge bg-white text-gray border align-self-start mt-2 mt-md-0 py-2 px-3 rounded-pill">Jan 2023 – Present</span>
+                        </div>
+                        <ul class="text-gray mb-0 ps-3 mt-3">
+                            <li class="mb-2">Led execution and architecture design of distributed microservices frameworks.</li>
+                            <li class="mb-2">Optimized rendering routines across interfaces, elevating responsiveness matrices.</li>
+                            <li>Collaborated with product teams to design modular, fluid UI elements natively.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item d-flex" data-aos="fade-up">
+                    <div class="timeline-dot-wrapper"><div class="timeline-dot"></div></div>
+                    <div class="timeline-content p-4 bg-light-bg rounded shadow-sm border w-100 ms-4">
+                        <div class="d-flex flex-column flex-md-row justify-content-between mb-2">
+                            <div>
+                                <h3 class="h5 fw-bold text-dark mb-0">Frontend Developer Intern</h3>
+                                <h4 class="h6 text-blue mb-0">XYZ Tech Pvt. Ltd.</h4>
+                            </div>
+                            <span class="badge bg-white text-gray border align-self-start mt-2 mt-md-0 py-2 px-3 rounded-pill">Jun 2022 – Dec 2022</span>
+                        </div>
+                        <ul class="text-gray mb-0 ps-3 mt-3">
+                            <li class="mb-2">Maintained front-end functional codebases built upon modular framework designs.</li>
+                            <li class="mb-2">Integrated secure application programmatic interfaces (APIs) with modern frontend architectures.</li>
+                            <li>Fixed cross-browser visual bugs to match responsive user layouts uniformly.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-5 bg-light-section">
+        <div class="container py-4">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">SKILLS</h2>
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skills-card p-4 bg-white rounded shadow-sm border h-100">
+                        <h3 class="h5 fw-bold border-bottom pb-3 mb-4 text-dark"><i class="bi bi-code-slash text-blue me-2"></i>Technical Skills</h3>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">HTML/CSS</span><span class="text-blue fw-bold">90%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">JavaScript</span><span class="text-blue fw-bold">85%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">React.js</span><span class="text-blue fw-bold">80%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">Node.js</span><span class="text-blue fw-bold">75%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="75%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">MongoDB</span><span class="text-blue fw-bold">70%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="70%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skills-card p-4 bg-white rounded shadow-sm border h-100">
+                        <h3 class="h5 fw-bold border-bottom pb-3 mb-4 text-dark"><i class="bi bi-graph-up-arrow text-blue me-2"></i>Business Skills</h3>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">Project Management</span><span class="text-blue fw-bold">85%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">Problem Solving</span><span class="text-blue fw-bold">90%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">Communication</span><span class="text-blue fw-bold">85%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">Leadership</span><span class="text-blue fw-bold">75%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skills-card p-4 bg-white rounded shadow-sm border h-100">
+                        <h3 class="h5 fw-bold border-bottom pb-3 mb-4 text-dark"><i class="bi bi-people-fill text-blue me-2"></i>Soft Skills</h3>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">Teamwork</span><span class="text-blue fw-bold">90%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">Adaptability</span><span class="text-blue fw-bold">85%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item mb-3">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">Time Management</span><span class="text-blue fw-bold">80%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="d-flex justify-content-between mb-1"><span class="fw-semibold text-gray">Creativity</span><span class="text-blue fw-bold">75%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-5 bg-white-section">
+        <div class="container py-4">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">PROJECTS</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card bg-white rounded shadow-sm border overflow-hidden h-100">
+                        <div class="thumb-wrapper"><div class="placeholder-thumb"><i class="bi bi-laptop fs-1 text-gray"></i></div></div>
+                        <div class="p-4 card-body-custom">
+                            <h3 class="h5 fw-bold text-dark mb-2">E-Commerce Platform</h3>
+                            <p class="text-gray card-text mb-4">A high-performance modern digital store complete with secure micro-transaction engines, localized inventory, and dynamic checkouts.</p>
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-primary-custom btn-sm py-2 px-3"><i class="bi bi-box-arrow-up-right me-1"></i>Live Demo</a>
+                                <a href="#" class="btn btn-outline-custom-dark btn-sm py-2 px-3"><i class="bi bi-github me-1"></i>GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card bg-white rounded shadow-sm border overflow-hidden h-100">
+                        <div class="thumb-wrapper"><div class="placeholder-thumb"><i class="bi bi-kanban fs-1 text-gray"></i></div></div>
+                        <div class="p-4 card-body-custom">
+                            <h3 class="h5 fw-bold text-dark mb-2">Task Management App</h3>
+                            <p class="text-gray card-text mb-4">A real-time administrative pipeline tracking application with visual board distributions, data matrices, and secure sockets configuration.</p>
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-primary-custom btn-sm py-2 px-3"><i class="bi bi-box-arrow-up-right me-1"></i>Live Demo</a>
+                                <a href="#" class="btn btn-outline-custom-dark btn-sm py-2 px-3"><i class="bi bi-github me-1"></i>GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-card bg-white rounded shadow-sm border overflow-hidden h-100">
+                        <div class="thumb-wrapper"><div class="placeholder-thumb"><i class="bi bi-cloud-sun fs-1 text-gray"></i></div></div>
+                        <div class="p-4 card-body-custom">
+                            <h3 class="h5 fw-bold text-dark mb-2">Weather Forecasting Hub</h3>
+                            <p class="text-gray card-text mb-4">An elegant client application querying structured geo-coordinate climate telemetry systems alongside clean geographic mapping overlays.</p>
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-primary-custom btn-sm py-2 px-3"><i class="bi bi-box-arrow-up-right me-1"></i>Live Demo</a>
+                                <a href="#" class="btn btn-outline-custom-dark btn-sm py-2 px-3"><i class="bi bi-github me-1"></i>GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="py-5 bg-light-section">
+        <div class="container py-4">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">CERTIFICATIONS</h2>
+            <div class="row g-4">
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="cert-card p-4 bg-white rounded shadow-sm border text-center h-100">
+                        <div class="cert-icon-wrapper mx-auto mb-3"><i class="fa-brands fa-aws fs-2 text-warning"></i></div>
+                        <h3 class="h6 fw-bold text-dark mb-1">AWS Cloud Practitioner</h3>
+                        <p class="text-xs text-purple fw-semibold mb-2">Amazon Web Services</p>
+                        <span class="text-xs text-gray d-block mt-auto">Year: 2023</span>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="cert-card p-4 bg-white rounded shadow-sm border text-center h-100">
+                        <div class="cert-icon-wrapper mx-auto mb-3"><i class="fa-brands fa-react fs-2 text-info"></i></div>
+                        <h3 class="h6 fw-bold text-dark mb-1">Advanced React Developer</h3>
+                        <p class="text-xs text-purple fw-semibold mb-2">Meta / Coursera</p>
+                        <span class="text-xs text-gray d-block mt-auto">Year: 2023</span>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="cert-card p-4 bg-white rounded shadow-sm border text-center h-100">
+                        <div class="cert-icon-wrapper mx-auto mb-3"><i class="fa-brands fa-js fs-2 text-primary"></i></div>
+                        <h3 class="h6 fw-bold text-dark mb-1">Full Stack Engineering</h3>
+                        <p class="text-xs text-purple fw-semibold mb-2">Codecademy</p>
+                        <span class="text-xs text-gray d-block mt-auto">Year: 2022</span>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="cert-card p-4 bg-white rounded shadow-sm border text-center h-100">
+                        <div class="cert-icon-wrapper mx-auto mb-3"><i class="fa-solid fa-shield-halved fs-2 text-danger"></i></div>
+                        <h3 class="h6 fw-bold text-dark mb-1">Cybersecurity Essentials</h3>
+                        <p class="text-xs text-purple fw-semibold mb-2">Cisco Networking Academy</p>
+                        <span class="text-xs text-gray d-block mt-auto">Year: 2022</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="py-5 bg-white-section">
+        <div class="container py-4">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">ACHIEVEMENTS</h2>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="achievement-card p-4 bg-light-bg rounded shadow-sm border text-center">
+                        <div class="ach-icon bg-soft-blue text-blue mx-auto mb-3"><i class="bi bi-trophy-fill fs-3"></i></div>
+                        <h3 class="h5 fw-bold text-dark mb-2">Hackathon Winner</h3>
+                        <p class="text-gray mb-0">Secured 1st place among 50 competing engineering teams globally at Smart India Hackathon.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="achievement-card p-4 bg-light-bg rounded shadow-sm border text-center">
+                        <div class="ach-icon bg-soft-purple text-purple mx-auto mb-3"><i class="bi bi-medal-fill fs-3"></i></div>
+                        <h3 class="h5 fw-bold text-dark mb-2">Academic Excellence</h3>
+                        <p class="text-gray mb-0">Conferred continuous merit scholarship standing inside the top 5% across engineering departments.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="achievement-card p-4 bg-light-bg rounded shadow-sm border text-center">
+                        <div class="ach-icon bg-soft-blue text-blue mx-auto mb-3"><i class="bi bi-star-fill fs-3"></i></div>
+                        <h3 class="h5 fw-bold text-dark mb-2">Open Source Contributor</h3>
+                        <p class="text-gray mb-0">Successfully written and merged core architectural components into global mainstream web modules.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-5 bg-light-section">
+        <div class="container py-4">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">TESTIMONIALS</h2>
+            <div class="swiper testimonials-slider max-w-800" data-aos="zoom-in">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide bg-white p-4 p-md-5 rounded shadow-sm border">
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-3 text-center">
+                                <div class="testimonial-avatar mx-auto bg-soft-purple text-purple fs-2 fw-bold d-flex align-items-center justify-content-center rounded-circle">SR</div>
+                            </div>
+                            <div class="col-md-9 text-start">
+                                <p class="fs-5 text-gray italic mb-4">"Ravi is a dedicated developer with excellent problem-solving skills. He is always eager to learn and contribute to the team."</p>
+                                <h4 class="h6 fw-bold text-dark mb-0">Sandeep Raj</h4>
+                                <small class="text-purple fw-semibold">Project Manager, ABC Solutions</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide bg-white p-4 p-md-5 rounded shadow-sm border">
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-3 text-center">
+                                <div class="testimonial-avatar mx-auto bg-soft-blue text-blue fs-2 fw-bold d-flex align-items-center justify-content-center rounded-circle">AK</div>
+                            </div>
+                            <div class="col-md-9 text-start">
+                                <p class="fs-5 text-gray italic mb-4">"Exceeded expectations throughout our software modernization lifecycle. Exceptional technical precision."</p>
+                                <h4 class="h6 fw-bold text-dark mb-0">Amit Kumar</h4>
+                                <small class="text-purple fw-semibold">Technical Director, XYZ Tech</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination mt-4 position-relative"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 resume-cta-section text-white position-relative overflow-hidden">
+        <div class="container py-3 position-relative z-1">
+            <div class="row align-items-center justify-content-between g-4">
+                <div class="col-md-8 d-flex align-items-center flex-column flex-sm-row text-center text-sm-start">
+                    <div class="cta-icon-box bg-white text-blue rounded p-3 mb-3 mb-sm-0 me-sm-4 shadow"><i class="bi bi-file-earmark-pdf fs-1"></i></div>
+                    <div>
+                        <h2 class="h3 fw-bold mb-1">Download My Resume</h2>
+                        <p class="mb-0 text-light-translucent">Get a detailed overview of my skills, experience and projects.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center text-md-end">
+                    <a href="#" class="btn btn-white-custom py-3 px-4 fw-bold shadow"><i class="bi bi-download me-2"></i>Download Resume</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-white-section">
+        <div class="container py-4">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">CONTACT ME</h2>
+            <div class="row g-5">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <h3 class="h4 fw-bold text-dark mb-4">Get In Touch</h3>
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="contact-icon bg-soft-blue text-blue p-3 rounded me-3 shadow-sm"><i class="bi bi-envelope-fill fs-4"></i></div>
+                        <div>
+                            <h4 class="h6 fw-bold text-gray mb-1">Email</h4>
+                            <a href="mailto:sudesh@example.com" class="text-dark text-decoration-none fw-semibold">sudesh@example.com</a>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="contact-icon bg-soft-blue text-blue p-3 rounded me-3 shadow-sm"><i class="bi bi-telephone-fill fs-4"></i></div>
+                        <div>
+                            <h4 class="h6 fw-bold text-gray mb-1">Phone</h4>
+                            <a href="tel:+919876543210" class="text-dark text-decoration-none fw-semibold">+91 98765 43210</a>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start">
+                        <div class="contact-icon bg-soft-blue text-blue p-3 rounded me-3 shadow-sm"><i class="bi bi-geo-alt-fill fs-4"></i></div>
+                        <div>
+                            <h4 class="h6 fw-bold text-gray mb-1">Location</h4>
+                            <p class="text-dark fw-semibold mb-0">Bangalore, Karnataka, India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left">
+                    <form id="contactForm" class="p-4 bg-light-bg rounded shadow-sm border">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label text-gray small fw-semibold">Name</label>
+                                <input type="text" class="form-control py-2" required placeholder="John Doe">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-gray small fw-semibold">Email</label>
+                                <input type="email" class="form-control py-2" required placeholder="john@example.com">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-gray small fw-semibold">Subject</label>
+                                <input type="text" class="form-control py-2" required placeholder="Project Opportunity">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-gray small fw-semibold">Message</label>
+                                <textarea class="form-control" rows="5" required placeholder="Tell me about your project details..."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary-custom w-100 py-3"><i class="bi bi-send-fill me-2"></i>Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 text-white">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-md-4 text-center text-md-start">
+                    <div class="d-flex align-items-center justify-content-center justify-content-md-start mb-3">
+                        <div class="logo-box me-2 border-white text-white">RK</div>
+                        <h4 class="h5 fw-bold mb-0 text-white tracking-wide">Ravi Kumar</h4>
+                    </div>
+                    <p class="text-xs text-gray-translucent mb-0">&copy; 2026 Ravi Kumar. All rights reserved.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="footer-links d-flex flex-wrap justify-content-center gap-3 text-xs text-uppercase">
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#experience">Experience</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#skills">Skills</a>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center text-md-end">
+                    <div class="d-flex justify-content-center justify-content-md-end gap-3 social-icons">
+                        <a href="#" class="rounded-circle d-flex align-items-center justify-content-center"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="rounded-circle d-flex align-items-center justify-content-center"><i class="bi bi-github"></i></a>
+                        <a href="#" class="rounded-circle d-flex align-items-center justify-content-center"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn" class="btn rounded-circle d-none align-items-center justify-content-center shadow" type="button">
+        <i class="bi bi-arrow-up-short fs-4"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
